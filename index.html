@@ -45,6 +45,7 @@
         <a href="#comparison">השוואה מהירה</a>
         <a href="#notes">הערות חשובות</a>
         <a href="#setup">מדריך חיבור</a>
+        <button type="button" class="nav-action-btn" id="open-kindle-guide-nav" data-open-kindle-modal>רכישת קינדל</button>
       </nav>
 
       <div class="reader-controls" aria-label="התאמת תצוגת קריאה">
@@ -80,6 +81,15 @@
               </svg>
             </a>
             <a href="#setup" class="btn btn-secondary" id="hero-cta-setup">מדריך חיבור מהיר לאמזון</a>
+            <button type="button" class="btn btn-accent-soft" id="open-kindle-guide-hero" data-open-kindle-modal>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" />
+                <line x1="9" y1="7" x2="15" y2="7" />
+                <line x1="9" y1="11" x2="15" y2="11" />
+                <line x1="9" y1="15" x2="13" y2="15" />
+              </svg>
+              <span>איזה קינדל לקנות בישראל?</span>
+            </button>
           </div>
         </div>
       </div>
@@ -535,6 +545,26 @@
         </div>
       </div>
     </section>
+
+    <!-- Kindle Buying Summary Strip -->
+    <section class="section section--compact" id="buy-kindle" aria-labelledby="buy-kindle-heading">
+      <div class="container">
+        <div class="buy-strip">
+          <div class="buy-strip-copy">
+            <span class="buy-strip-kicker">עוד אין לכם קינדל?</span>
+            <h2 class="buy-strip-title" id="buy-kindle-heading">תקציר רכישת קינדל בישראל (שחור-לבן)</h2>
+            <p class="buy-strip-desc">
+              הדגם המומלץ לרוב הקוראים הוא <span class="ltr-token">Kindle Paperwhite</span> דור 12 — מסך 7 אינץ׳ שחור-לבן ללא השתקפות ועם אור חם מתכוונן (לא הדגם הצבעוני).
+            </p>
+          </div>
+          <div class="buy-strip-action">
+            <button type="button" class="btn btn-primary" id="open-kindle-guide-strip" data-open-kindle-modal>
+              למדריך הקנייה, הטיפים והחנויות
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -543,6 +573,140 @@
       <a href="#top" id="back-to-top">חזרה למעלה ↑</a>
     </div>
   </footer>
+
+  <!-- Kindle Buying Guide Modal -->
+  <dialog class="kindle-modal" id="kindle-buying-modal" aria-labelledby="kindle-modal-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">תקציר קנייה · דגם שחור-לבן</span>
+          <h2 class="modal-title" id="kindle-modal-title">איזה קינדל פייפרווייט כדאי לקנות בישראל?</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-kindle-modal" aria-label="סגירת תקציר הרכישה">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- 1. Recommended Models -->
+        <div class="modal-section">
+          <h3 class="modal-section-title">הדגמים המומלצים (דור 12)</h3>
+          <div class="model-grid">
+            <article class="model-card model-card--recommended">
+              <span class="model-badge">הבחירה המשתלמת לרוב הקוראים</span>
+              <h4 class="model-name"><span class="ltr-token">Kindle Paperwhite 16GB</span> (דור 12)</h4>
+              <p class="model-desc">
+                מסך 7 אינץ׳ שחור-לבן (<span class="ltr-token">300 ppi</span>) ללא השתקפות, אור חם מתכוונן לקריאה בלילה, עמידות למים בתקן <span class="ltr-token">IPX8</span>, חיבור <span class="ltr-token">USB-C</span>, נפח <span class="ltr-token">16GB</span> המספיק לאלפי ספרים וסוללה לשבועות ארוכים.
+              </p>
+            </article>
+
+            <article class="model-card">
+              <span class="model-badge">גרסת הפרימיום</span>
+              <h4 class="model-name"><span class="ltr-token">Kindle Paperwhite Signature Edition 32GB</span> (דור 12)</h4>
+              <p class="model-desc">
+                כל תכונות הדגם הרגיל, בתוספת נפח כפול (<span class="ltr-token">32GB</span>), חיישן תאורה אוטומטית לסביבה, טעינה אלחוטית, ותמיד <strong>ללא פרסומות (<span class="ltr-token">No Ads</span>)</strong> במסך הנעילה.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 2. Important Buying Checks -->
+        <div class="modal-section">
+          <h3 class="modal-section-title">מה חשוב לבדוק לפני הקנייה?</h3>
+          <ul class="buyer-checklist">
+            <li>
+              <strong>ללא פרסומות (<span class="ltr-token">No Ads</span>):</strong> בדגם ה-<span class="ltr-token">16GB</span> נמכרות שתי גרסאות — עדיף לבחור בגרסת <span class="ltr-token">No Ads</span> כדי שמסך הנעילה יציג את כריכת הספר ולא מודעות של אמזון.
+            </li>
+            <li>
+              <strong>דור 12 מול דור 13:</strong> אמזון השיקה לאחרונה בחו״ל דור 13 (מעט דק יותר), אך המלאי השוטף בישראל הוא דור 12 — וחוויית הקריאה והמסך בעברית כמעט זהים לחלוטין.
+            </li>
+            <li>
+              <strong>עברית מלאה בספרים:</strong> תפריטי המכשיר באנגלית בלבד, אך הקריאה בעברית מלאה (יישור מימין לשמאל, שינוי גופנים והגדלת טקסט).
+            </li>
+            <li>
+              <strong>לא להתבלבל בשם הדגם:</strong> ה-<span class="ltr-token">Kindle</span> הבסיסי (6 אינץ׳) הוא ללא אור חם וללא עמידות למים; ה-<span class="ltr-token">Kindle Colorsoft</span> הוא הדגם הצבעוני, שמסכו מעט פחות חד לקריאת טקסט שחור-לבן.
+            </li>
+          </ul>
+        </div>
+
+        <!-- 3. Where to Buy in Israel -->
+        <div class="modal-section">
+          <h3 class="modal-section-title">איפה קונים בישראל?</h3>
+          <div class="store-links-grid">
+            <a href="https://www.steimatzky.co.il/06-06-digital-books-main/digital-book-readers/06-06-kindle" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-steimatzky">
+              <div class="store-link-info">
+                <span class="store-link-name">סטימצקי</span>
+                <span class="store-link-sub">מכשירי <span class="ltr-token">Kindle</span></span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a href="https://www.ivory.co.il/brand/kindle" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-ivory">
+              <div class="store-link-info">
+                <span class="store-link-name">אייבורי</span>
+                <span class="store-link-sub">דגמי קינדל במלאי</span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a href="https://ksp.co.il/mob/cat/105835" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-ksp">
+              <div class="store-link-info">
+                <span class="store-link-name"><span class="ltr-token">KSP</span></span>
+                <span class="store-link-sub">קטגוריית <span class="ltr-token">Paperwhite</span></span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a href="https://www.bug.co.il/brand/amazon/kindle/paperwhite/16gb" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-bug">
+              <div class="store-link-info">
+                <span class="store-link-name">באג</span>
+                <span class="store-link-sub"><span class="ltr-token">Paperwhite 16GB</span></span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a href="https://www.kravitz.co.il/collections/kindle" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-kravitz">
+              <div class="store-link-info">
+                <span class="store-link-name">קרביץ</span>
+                <span class="store-link-sub">קולקציית <span class="ltr-token">Kindle</span></span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+
+            <a href="https://www.zap.co.il/models.aspx?sog=e-digitalbook&db1818981=3059353" target="_blank" rel="noopener noreferrer" class="store-link-card" id="buy-link-zap">
+              <div class="store-link-info">
+                <span class="store-link-name">השוואת מחירים ב-<span class="ltr-token">ZAP</span></span>
+                <span class="store-link-sub">השוואה וחנויות באילת</span>
+              </div>
+              <svg class="store-link-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+          <p class="modal-hint">טיפ: ברכישה באילת או בדיוטי פרי ניתן לרוב לחסוך את המע״מ.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

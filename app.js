@@ -114,4 +114,51 @@
       if (activePanel) activePanel.hidden = false;
     });
   });
+
+  // --- Kindle Buying Guide Modal ---
+  const kindleModal = document.getElementById("kindle-buying-modal");
+  const modalSurface = kindleModal ? kindleModal.querySelector(".modal-surface") : null;
+  const modalBody = kindleModal ? kindleModal.querySelector(".modal-body") : null;
+  const closeModalBtn = document.getElementById("close-kindle-modal");
+  const openModalTriggers = document.querySelectorAll("[data-open-kindle-modal]");
+  let lastFocusedTrigger = null;
+
+  if (kindleModal && typeof kindleModal.showModal === "function") {
+    openModalTriggers.forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        lastFocusedTrigger = trigger;
+        if (modalBody) modalBody.scrollTop = 0;
+        kindleModal.showModal();
+        document.body.classList.add("modal-open");
+      });
+    });
+
+    if (closeModalBtn) {
+      closeModalBtn.addEventListener("click", () => {
+        kindleModal.close();
+      });
+    }
+
+    kindleModal.addEventListener("click", (event) => {
+      if (event.target !== kindleModal) return;
+      if (modalSurface) {
+        const rect = modalSurface.getBoundingClientRect();
+        const insideSurface =
+          event.clientX >= rect.left &&
+          event.clientX <= rect.right &&
+          event.clientY >= rect.top &&
+          event.clientY <= rect.bottom;
+        if (insideSurface) return;
+      }
+      kindleModal.close();
+    });
+
+    kindleModal.addEventListener("close", () => {
+      document.body.classList.remove("modal-open");
+      if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === "function") {
+        lastFocusedTrigger.focus();
+      }
+      lastFocusedTrigger = null;
+    });
+  }
 })();
