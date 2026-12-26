@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>קינדל בעברית — מקורות מאומתים לספרים בעברית ל-Kindle</title>
+  <meta
+    name="description"
+    content="מדריך נקי ומאומת לחובבי קריאה: כל החנויות והמקורות שניתן לרכוש או להוריד מהם ספרים בעברית ולהעביר בוודאות למכשירי אמזון קינדל (Kindle)."
+  />
+  <meta property="og:title" content="קינדל בעברית — מקורות מאומתים לספרים בעברית ל-Kindle" />
+  <meta
+    property="og:description"
+    content="סטימצקי דיגיטל, מנדלי מוכר ספרים, ספרים בעלמא וחנות קינדל באמזון — קישורים ישירים, הערות דיוק ומדריך חיבור קצר."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238b3a2b'/%3E%3Cpath d='M7 9.5C7 8.67 7.67 8 8.5 8H14c1.1 0 2 .9 2 2v14c0-.83-.67-1.5-1.5-1.5H8.5C7.67 22.5 7 21.83 7 21V9.5zm18 0C25 8.67 24.33 8 23.5 8H18c-1.1 0-2 .9-2 2v14c0-.83.67-1.5 1.5-1.5h6c.83 0 1.5-.67 1.5-1.5V9.5z' fill='none' stroke='%23fffdf9' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+        </span>
+        <span>קינדל בעברית</span>
+      </a>
+
+      <nav class="main-nav" aria-label="ניווט ראשי">
+        <a href="#sources">המקורות המאומתים</a>
+        <a href="#comparison">השוואה מהירה</a>
+        <a href="#notes">הערות חשובות</a>
+        <a href="#setup">מדריך חיבור</a>
+      </nav>
+
+      <div class="reader-controls" aria-label="התאמת תצוגת קריאה">
+        <div class="control-group" role="group" aria-label="ערכת קריאה">
+          <button type="button" class="theme-btn" id="theme-paper" data-theme-value="paper" aria-pressed="true">נייר</button>
+          <button type="button" class="theme-btn" id="theme-sepia" data-theme-value="sepia" aria-pressed="false">ספיה</button>
+          <button type="button" class="theme-btn" id="theme-night" data-theme-value="night" aria-pressed="false">לילה</button>
+        </div>
+        <div class="control-group" role="group" aria-label="גודל גופן">
+          <button type="button" class="font-btn" id="font-decrease" aria-label="הקטנת טקסט" title="הקטנת טקסט">א-</button>
+          <button type="button" class="font-btn" id="font-increase" aria-label="הגדלת טקסט" title="הגדלת טקסט">א+</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <span class="hero-kicker">מדריך מרוכז ומאומת לחובבי קריאה</span>
+          <h1>ספרים בעברית לקינדל — המקורות שעובדים בוודאות</h1>
+          <p class="hero-lead">
+            ריכוז קישורים ישירים לחנויות ולהוצאות שמהן ניתן לרכוש או להוריד ספרים דיגיטליים בעברית ולהעביר אותם ישירות למכשיר הקינדל, לאחר הגדרה חד-פעמית של כתובת המייל של הקינדל בחשבון אמזון.
+          </p>
+          <div class="hero-actions">
+            <a href="#sources" class="btn btn-primary" id="hero-cta-sources">
+              <span>למקורות המאומתים</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#setup" class="btn btn-secondary" id="hero-cta-setup">מדריך חיבור מהיר לאמזון</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Sources -->
+    <section class="section" id="sources" aria-labelledby="sources-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="sources-heading">ארבעת המקורות המרכזיים</h2>
+          <p class="section-subtitle">
+            כל מקור ברשימה מאפשר קריאה ישירה ונוחה במכשיר הקינדל עצמו — ללא תלות בדפדפן חיצוני או באפליקציה סגורה.
+          </p>
+        </div>
+
+        <div class="sources-grid">
+          <!-- 1. Steimatzky Digital -->
+          <article class="source-card" id="card-steimatzky">
+            <div>
+              <div class="source-top">
+                <span class="source-index">01</span>
+                <span class="source-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  המבחר הגדול בישראל
+                </span>
+              </div>
+              <h3 class="source-title">סטימצקי דיגיטל</h3>
+              <p class="source-meta">שליחה ישירה למכשיר בלחיצת כפתור</p>
+              <p class="source-desc">
+                המבחר הגדול בישראל של ספרים דיגיטליים בעברית. לאחר חיבור חד-פעמי של כתובת הקינדל ואישור כתובת השולח בחשבון אמזון, כל ספר שרוכשים נשלח ישירות למכשיר בלחיצת כפתור.
+              </p>
+            </div>
+            <div class="source-footer">
+              <a
+                href="https://www.steimatzky.co.il/06-06-digital-books-main"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-cta"
+                id="link-steimatzky"
+              >
+                <span>מעבר לסטימצקי דיגיטל</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <a
+                href="https://www.steimatzky.co.il/customer-service/digital-kindle"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-sublink"
+                id="link-steimatzky-guide"
+              >
+                מדריך הקינדל של סטימצקי
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Mendele -->
+          <article class="source-card" id="card-mendele">
+            <div>
+              <div class="source-top">
+                <span class="source-index">02</span>
+                <span class="source-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  שליחה ישירה לקינדל
+                </span>
+              </div>
+              <h3 class="source-title">מנדלי מוכר ספרים ברשת</h3>
+              <p class="source-meta">ספרות מקור, עיון והוצאות עצמאיות</p>
+              <p class="source-desc">
+                רוכשים ספרים דיגיטליים עם תמיכה בקינדל ומקבלים שליחה ישירה לחשבון הקינדל לאחר הוספת כתובות המייל המורשות של האתר בהגדרות אמזון:
+              </p>
+              <div class="sender-chips" aria-label="כתובות מייל מורשות להעתקה עבור מנדלי">
+                <button type="button" class="copy-chip" data-copy="support@mendele.co.il" title="העתקת כתובת">
+                  <span>support@mendele.co.il</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" />
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                </button>
+                <button type="button" class="copy-chip" data-copy="info@sifriapp.co.il" title="העתקת כתובת">
+                  <span>info@sifriapp.co.il</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" />
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="source-footer">
+              <a
+                href="https://www.mendele.co.il/product-tag/%D7%A7%D7%99%D7%A0%D7%93%D7%9C/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-cta"
+                id="link-mendele"
+              >
+                <span>מעבר למנדלי מוכר ספרים</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <a
+                href="https://www.mendele.co.il/support/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-sublink"
+                id="link-mendele-guide"
+              >
+                מדריך לקורא במנדלי
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Sfarim Bealma -->
+          <article class="source-card" id="card-alma">
+            <div>
+              <div class="source-top">
+                <span class="source-index">03</span>
+                <span class="source-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  כולל סיפורים חינמיים
+                </span>
+              </div>
+              <h3 class="source-title">ספרים בעלמא</h3>
+              <p class="source-meta">הוצאה עצמאית · קטגוריה ייעודית לקינדל</p>
+              <p class="source-desc">
+                הוצאה עצמאית עם קטגוריית קינדל ייעודית (כולל סיפורים חינמיים), המספקת קבצים מותאמים להורדה ולשליחה נוחה ישירות אל המכשיר.
+              </p>
+            </div>
+            <div class="source-footer">
+              <a
+                href="https://almabooks.co.il/format/kindle/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-cta"
+                id="link-alma"
+              >
+                <span>לקטלוג הקינדל של בעלמא</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <a
+                href="https://almabooks.co.il/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-sublink"
+                id="link-alma-home"
+              >
+                לאתר הראשי של בעלמא
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Amazon Kindle Store -->
+          <article class="source-card" id="card-amazon">
+            <div>
+              <div class="source-top">
+                <span class="source-index">04</span>
+                <span class="source-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  הורדה אוטומטית ללא הגדרות
+                </span>
+              </div>
+              <h3 class="source-title">חנות אמזון (Kindle Store)</h3>
+              <p class="source-meta">תמיכה רשמית בפרסום ספרים בעברית</p>
+              <p class="source-desc">
+                אמזון תומכת רשמית בפרסום ספרים בעברית. המבחר בעברית מצומצם יותר בהשוואה לחנויות הישראליות, אך הרכישה וההורדה אל הקינדל אוטומטיות לחלוטין ללא צורך בהגדרות מייל.
+              </p>
+            </div>
+            <div class="source-footer">
+              <a
+                href="https://www.amazon.com/s?k=Hebrew+Edition&i=digital-text"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-cta"
+                id="link-amazon"
+              >
+                <span>מעבר לחנות קינדל באמזון</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <a
+                href="https://www.amazon.com/s?k=%D7%A1%D7%A4%D7%A8%D7%99%D7%9D+%D7%91%D7%A2%D7%91%D7%A8%D7%99%D7%AA&i=digital-text"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="source-sublink"
+                id="link-amazon-he"
+              >
+                חיפוש "ספרים בעברית"
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="table-block" id="comparison">
+          <h3 class="table-heading">סיכום והשוואה מהירה</h3>
+          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">חנות או מקור</th>
+                  <th scope="col">קישור לחנות</th>
+                  <th scope="col">איך זה עובד</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="table-store-name">סטימצקי דיגיטל</td>
+                  <td>
+                    <a class="table-link" href="https://www.steimatzky.co.il/06-06-digital-books-main" target="_blank" rel="noopener noreferrer">סטימצקי דיגיטל ↗</a>
+                  </td>
+                  <td>המבחר הגדול בישראל; שולחים ישירות למכשיר בלחיצת כפתור לאחר חיבור חד-פעמי של כתובת הקינדל ואישור השולח באמזון.</td>
+                </tr>
+                <tr>
+                  <td class="table-store-name">מנדלי מוכר ספרים ברשת</td>
+                  <td>
+                    <a class="table-link" href="https://www.mendele.co.il/product-tag/%D7%A7%D7%99%D7%A0%D7%93%D7%9C/" target="_blank" rel="noopener noreferrer">מנדלי מוכר ספרים ↗</a>
+                  </td>
+                  <td>קונים ספרים דיגיטליים עם תמיכה בקינדל ומקבלים שליחה ישירה לחשבון הקינדל לאחר הוספת כתובות המייל המורשות של האתר.</td>
+                </tr>
+                <tr>
+                  <td class="table-store-name">ספרים בעלמא</td>
+                  <td>
+                    <a class="table-link" href="https://almabooks.co.il/format/kindle/" target="_blank" rel="noopener noreferrer">קטלוג הקינדל של בעלמא ↗</a>
+                  </td>
+                  <td>הוצאה עצמאית עם קטגוריה ייעודית לקינדל (כולל סיפורים חינמיים), שמספקת קבצים מותאמים להורדה ושליחה למכשיר.</td>
+                </tr>
+                <tr>
+                  <td class="table-store-name">חנות אמזון (Kindle Store)</td>
+                  <td>
+                    <a class="table-link" href="https://www.amazon.com/s?k=Hebrew+Edition&i=digital-text" target="_blank" rel="noopener noreferrer">חנות קינדל באמזון ↗</a>
+                  </td>
+                  <td>אמזון תומכת רשמית בפרסום ספרים בעברית; המבחר מצומצם יותר, אך ההורדה למכשיר אוטומטית לחלוטין ללא הגדרות.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important Accuracy Notes -->
+    <section class="section" id="notes" aria-labelledby="notes-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="notes-heading">הערות חשובות לדיוק</h2>
+          <p class="section-subtitle">
+            מה כדאי לדעת לפני שקונים, כדי שלא תיתקעו עם ספר שאי אפשר להעביר למכשיר.
+          </p>
+        </div>
+
+        <div class="notes-grid">
+          <div class="note-card">
+            <span class="note-label">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+              למה לא ברשימה
+            </span>
+            <h3>אינדיבוק ועברית (e-vrit)</h3>
+            <p>
+              <strong>אינדיבוק:</strong> למרות שיש באינדיבוק מאמרים ישנים המזכירים קינדל, לפי דף השאלות והתשובות הרשמי שלהם הספרים הנמכרים כיום מיועדים לאפליקציה שלהם בלבד ואינם ניתנים לקריאה בקינדל.
+            </p>
+            <p>
+              <strong>עברית (e-vrit):</strong> מאפשרת קריאה בקינדל רק דרך הדפדפן הפנימי של הקינדל אונליין, ולא כהורדת קובץ למכשיר.
+            </p>
+            <div class="note-links">
+              <a
+                href="https://indiebook.co.il/11/%D7%A7%D7%A0%D7%99%D7%99%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%95%D7%AA%D7%A9%D7%91%D7%95%D7%AA"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                שאלות ותשובות באינדיבוק ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="note-card note-card--tip">
+            <span class="note-label">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2z" />
+                <path d="M9 21h6" />
+              </svg>
+              טיפ שימושי
+            </span>
+            <h3>ספר מסטימצקי לא הגיע לקינדל?</h3>
+            <p>
+              כתובת המייל השולחת של סטימצקי מתעדכנת מדי פעם מסיבות טכניות מול אמזון.
+            </p>
+            <p>
+              אם רכשתם ספר והוא לא מופיע על המכשיר, היכנסו לאזור האישי באתר סטימצקי, בדקו מהי כתובת השולח העדכנית וודאו שהיא מאושרת ברשימת השולחים המורשים בחשבון אמזון שלכם.
+            </p>
+            <div class="note-links">
+              <a
+                href="https://www.steimatzky.co.il/customer-service/digital-kindle"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                דף ההנחיות של סטימצקי לקינדל ↗
+              </a>
+              <a
+                href="https://www.amazon.com/mycd"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                הגדרות הקינדל באמזון ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Setup & Send to Kindle Guide -->
+    <section class="section" id="setup" aria-labelledby="setup-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="setup-heading">מדריך קצר: חיבור והעברת קבצים</h2>
+          <p class="section-subtitle">
+            הגדרה חד-פעמית של דקה אחת באמזון, והמכשיר מוכן לקבל ספרים בעברית.
+          </p>
+        </div>
+
+        <div class="guide-shell">
+          <div class="guide-tabs" role="tablist" aria-label="מדריכי קינדל">
+            <button
+              type="button"
+              class="guide-tab"
+              role="tab"
+              id="tab-amazon-setup"
+              aria-selected="true"
+              aria-controls="panel-amazon-setup"
+            >
+              הגדרת כתובת הקינדל באמזון (חד-פעמי)
+            </button>
+            <button
+              type="button"
+              class="guide-tab"
+              role="tab"
+              id="tab-send-files"
+              aria-selected="false"
+              aria-controls="panel-send-files"
+            >
+              העברת קבצים פרטיים (EPUB / DOCX)
+            </button>
+          </div>
+
+          <div class="guide-panel" role="tabpanel" id="panel-amazon-setup" aria-labelledby="tab-amazon-setup">
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <h4>מוצאים את כתובת הקינדל שלכם</h4>
+                  <p>
+                    נכנסים לחשבון אמזון תחת <strong>Manage Your Content and Devices ← Preferences ← Personal Document Settings</strong>. שם מופיעה הכתובת האישית שלכם (בסיומת <code dir="ltr">@kindle.com</code>).
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <h4>מאשרים את כתובות השולח של החנויות</h4>
+                  <p>
+                    באותו עמוד, תחת <strong>Approved Personal Document E-mail List</strong>, לוחצים על <em>Add a new approved e-mail address</em> ומוסיפים את כתובות המייל של החנויות שמהן אתם קונים (סטימצקי / מנדלי).
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <h4>מזינים את כתובת הקינדל בחנות ושולחים</h4>
+                  <p>
+                    מדביקים את כתובת ה-<code dir="ltr">@kindle.com</code> באזור האישי בחנות הספרים. מרגע זה, כל ספר שתשלחו יירד אוטומטית לקינדל ברגע שהוא מחובר ל-Wi-Fi.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <div class="guide-action-row">
+              <span class="guide-hint">טיפ: כדאי לוודא שהמכשיר מחובר ל-Wi-Fi וללחוץ Sync אם הספר מתעכב.</span>
+              <a
+                href="https://www.amazon.com/mycd"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="btn-amazon-mycd"
+              >
+                פתיחת הגדרות הקינדל באמזון ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="guide-panel" role="tabpanel" id="panel-send-files" aria-labelledby="tab-send-files" hidden>
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <h4>מורידים קובץ EPUB או DOCX</h4>
+                  <p>
+                    אמזון תומכת באופן רשמי בפורמט <strong>EPUB</strong> (כולל כיוון כתיבה עברי מימין לשמאל) וגם במסמכי Word (<code dir="ltr">.docx</code>) ו-PDF.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <h4>גוררים אל עמוד Send to Kindle</h4>
+                  <p>
+                    נכנסים לעמוד הרשמי של אמזון <strong>Send to Kindle</strong>, מתחברים לחשבון וגוררים את הקובץ ישירות לדפדפן — בלי צורך לשלוח מיילים.
+                  </p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <h4>הקובץ מומר ומסונכרן אוטומטית</h4>
+                  <p>
+                    תוך דקה או שתיים הספר מופיע בספריית הקינדל שלכם עם סנכרון מלא של עמוד הקריאה, סימניות והערות.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <div class="guide-action-row">
+              <span class="guide-hint">עובד מצוין גם עם קבצים שרוכשים או מורידים בחינם מספרים בעלמא.</span>
+              <a
+                href="https://www.amazon.com/sendtokindle"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="btn-send-to-kindle"
+              >
+                פתיחת Send to Kindle ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>קינדל בעברית · כל הקישורים מפנים ישירות לאתרי החנויות הרשמיים.</span>
+      <a href="#top" id="back-to-top">חזרה למעלה ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
