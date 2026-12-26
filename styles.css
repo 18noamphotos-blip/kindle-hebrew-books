@@ -414,6 +414,27 @@ button:focus-visible {
 
 .section {
   padding-block: 56px;
+  scroll-margin-top: 84px;
+}
+
+.table-block {
+  scroll-margin-top: 84px;
+}
+
+code,
+.ltr-token {
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--bg-subtle);
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--border-hairline);
 }
 
 .section + .section {
